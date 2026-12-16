@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-16T03:31:12Z",
+  "updated_utc": "2026-12-16T08:23:30Z",
   "stats": {
     "stars": 463,
     "signals": 747,
-    "out": 737,
+    "out": 740,
     "known": 4,
-    "open": 3,
+    "open": 0,
     "runs": 29
   },
   "runs": [
@@ -336,14 +336,14 @@
     {
       "id": "S104_seed2",
       "n": 28,
-      "title": "Sector 104, second draw, completed: one open grazing-eclipse candidate, TIC 396907792",
+      "title": "Sector 104, second draw: deep dive rules out both open candidates, TIC 396907792 and TIC 100895652",
       "start": "2026-11-04T03:46:04+00:00",
       "stars": 200,
       "signals": 312,
       "known": 0,
       "passed": 21,
-      "open": 2,
-      "out": 310
+      "open": 0,
+      "out": 312
     },
     {
       "id": "S104_seed2_partial81",
@@ -354,8 +354,8 @@
       "signals": 129,
       "known": 0,
       "passed": 6,
-      "open": 1,
-      "out": 128
+      "open": 0,
+      "out": 129
     }
   ],
   "signals": [
@@ -6618,8 +6618,8 @@
     {
       "id": "S104_seed2-TIC396907792-s1",
       "run": "S104_seed2",
-      "verdict": "open",
-      "label": "Candidate, verdict unsure",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "396907792",
       "signal": "1",
       "catalog_status": "NEW_CANDIDATE",
@@ -8874,8 +8874,8 @@
     {
       "id": "S104_seed2-TIC100895652-s3",
       "run": "S104_seed2",
-      "verdict": "open",
-      "label": "Candidate, verdict unsure",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "100895652",
       "signal": "3",
       "catalog_status": "NEW_CANDIDATE",
@@ -11866,8 +11866,8 @@
     {
       "id": "S104_seed2_partial81-TIC100895652-s3",
       "run": "S104_seed2_partial81",
-      "verdict": "open",
-      "label": "Candidate, verdict unsure",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "100895652",
       "signal": "3",
       "catalog_status": "NEW_CANDIDATE",
