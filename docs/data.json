@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-16T03:29:39Z",
+  "updated_utc": "2026-12-16T03:31:12Z",
   "stats": {
     "stars": 463,
     "signals": 747,
-    "out": 732,
+    "out": 737,
     "known": 4,
-    "open": 8,
+    "open": 3,
     "runs": 29
   },
   "runs": [
@@ -342,8 +342,8 @@
       "signals": 312,
       "known": 0,
       "passed": 21,
-      "open": 7,
-      "out": 305
+      "open": 2,
+      "out": 310
     },
     {
       "id": "S104_seed2_partial81",
@@ -8682,8 +8682,8 @@
     {
       "id": "S104_seed2-TIC160188533-s1",
       "run": "S104_seed2",
-      "verdict": "open",
-      "label": "Candidate, awaiting eyeball check",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "160188533",
       "signal": "1",
       "catalog_status": "NEW_CANDIDATE",
@@ -8875,7 +8875,7 @@
       "id": "S104_seed2-TIC100895652-s3",
       "run": "S104_seed2",
       "verdict": "open",
-      "label": "Candidate, awaiting eyeball check",
+      "label": "Candidate, verdict unsure",
       "tic": "100895652",
       "signal": "3",
       "catalog_status": "NEW_CANDIDATE",
@@ -9290,8 +9290,8 @@
     {
       "id": "S104_seed2-TIC111363724-s1",
       "run": "S104_seed2",
-      "verdict": "open",
-      "label": "Candidate, awaiting eyeball check",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "111363724",
       "signal": "1",
       "catalog_status": "NEW_CANDIDATE",
@@ -9530,8 +9530,8 @@
     {
       "id": "S104_seed2-TIC406244401-s1",
       "run": "S104_seed2",
-      "verdict": "open",
-      "label": "Candidate, awaiting eyeball check",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "406244401",
       "signal": "1",
       "catalog_status": "NEW_CANDIDATE",
@@ -10042,8 +10042,8 @@
     {
       "id": "S104_seed2-TIC165124046-s1",
       "run": "S104_seed2",
-      "verdict": "open",
-      "label": "Candidate, awaiting eyeball check",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "165124046",
       "signal": "1",
       "catalog_status": "NEW_CANDIDATE",
@@ -10122,8 +10122,8 @@
     {
       "id": "S104_seed2-TIC281765034-s1",
       "run": "S104_seed2",
-      "verdict": "open",
-      "label": "Candidate, awaiting eyeball check",
+      "verdict": "eyeballed_out",
+      "label": "Passed the robots, failed the eyeball",
       "tic": "281765034",
       "signal": "1",
       "catalog_status": "NEW_CANDIDATE",
