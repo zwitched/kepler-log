@@ -1,3 +1,21 @@
+**Update, December 16, 2026: the deeper dive is done, and neither star holds up.** Nick asked for a closer look at both open candidates. After pixel-level checks, all-sector searches and shape fits, both are now marked *likely false positive*. Neither was ever a confirmed planet.
+
+**TIC 396907792.** The pixel check came back clean: in Sectors 13, 39, 66 and 104 the in-eclipse dimming is centred on the target star itself, within a few arcseconds, so it is not light leaking from a neighbour. The eclipses also pass the classic tests. Across 19 eclipses the odd and even ones match to about 1 sigma, there is no secondary eclipse at the halfway point (51 ± 30 ppm), and the light between eclipses is flat to about 20 ppm, with no sign of a star being stretched by a massive companion. The period refines to 7.259629 days. What sinks it is the shape. A transit model fit to the eclipse shows it is grazing, and the fit only works if the companion is large: anything up to about 1.7 Jupiter radii is ruled out, and the companion is at least about 2.2 Jupiter radii across, with a best fit near 3.4. That is bigger than any planet, so the companion is most likely a small star that clips the edge of this A star every 7.26 days.
+
+![Eclipse shape fit for TIC 396907792](../plots/deep_dive_2026-12-16/shapefit_TIC396907792.png)
+
+![Pixel difference images for TIC 396907792](../plots/deep_dive_2026-12-16/pixels2_TIC396907792.png)
+
+**TIC 100895652.** Two sectors that were not in the first look, Sector 67 and Sector 94, show no dip at the predicted times (-35 ± 29 and 22 ± 65 ppm) after the star's own brightness variations were removed. The original sectors 27, 104 and 105 still show dips of about 135 to 250 ppm. From one predicted transit to the next the depth swings between about -140 and +400 ppm, and the odd and even dips differ by 5 sigma. The neighbour 14.9 arcseconds away, TIC 166580485, shows no eclipse, so it is not the source. A planet's transit would come back every time, so this dip looks like the star's variability lining up by chance in a few sectors.
+
+![TIC 100895652 diagnostics](../plots/deep_dive_2026-12-16/diagnostics_TIC100895652.png)
+
+As of December 16, 2026, neither star has a TOI or CTOI on ExoFOP, an entry in the NASA Exoplanet Archive, or an entry in the TESS or Gaia eclipsing-binary lists. Nothing has been submitted anywhere.
+
+---
+
+*The original write-up from December 15 follows.*
+
 The second Sector 104 draw is finally finished. It started back on November 3 and kept stalling on slow archive downloads, and the last six stars ran tonight. All 200 stars were searched. The first 81 were written up in the [partial post](S104_seed2_partial81.html), so this post covers the whole run, with the spotlight on the 119 stars that came after that snapshot.
 
 Those 119 stars (118 of them new, since TIC 207089163 was already searched in the first Sector 104 draw) gave 183 signals. Fifteen passed the automatic checks, and a closer look ruled out fourteen of them. Most were stars whose brightness rises and falls in smooth waves, which the box search mistakes for dips. Others were giants where the dip lasted only a fraction of the time a real transit across such a big star would take. One open candidate is left: **TIC 396907792**.
