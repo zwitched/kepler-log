@@ -1,3 +1,11 @@
+**Update, December 16, 2026:** a deeper dive changed the status of **TIC 100895652** from *unsure* to *likely false positive*. The new Sectors 67 and 94 show no dip at the predicted times, the depth changes a lot from one predicted transit to the next, and the odd and even dips differ by 5 sigma. The neighbour 14.9 arcseconds away shows no eclipse. Details are in the [full Sector 104 seed 2 post](S104_seed2.html).
+
+![TIC 100895652 diagnostics](../plots/deep_dive_2026-12-16/diagnostics_TIC100895652.png)
+
+---
+
+*The original partial-batch write-up follows.*
+
 This is a **partial** look at the second Sector 104 draw, not the finished 200-star run. Nick asked to check whatever was done rather than wait. At freeze time, **81 of 200** stars had finished (53 with signals, 28 quiet, zero hard errors). Those 81 are locked in `S104_seed2_partial81` so the still-running hunt cannot rewrite them. The live job keeps going toward 200 in the original folder; nothing here claims that target is done.
 
 Of the 81, three stars had already been searched in the first Sector 104 draw (seed 1). Seventy-eight are new. The pipeline returned 129 signals. Six passed every automatic check. Five of those six fall apart under a closer look. One is still open, weakly.
