@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17T03:07:02Z",
+  "updated_utc": "2026-12-17T03:07:15Z",
   "stats": {
     "stars": 702,
     "signals": 1086,
@@ -385,7 +385,7 @@
       "id": "S108_seed2",
       "n": 32,
       "title": "Sector 108, second draw: 20 stars, and the best-looking dip belongs to a neighbour",
-      "start": "2026-12-17T02:17:03+00:00",
+      "start": "2026-12-17T03:07:02+00:00",
       "stars": 20,
       "signals": 25,
       "known": 0,
