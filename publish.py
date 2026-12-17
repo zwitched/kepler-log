@@ -381,7 +381,7 @@ def load_all():
         sig.sort(key=lambda s: -(fnum(s["row"].get("snr")) or -1e9))
         writeup = (d / "writeup.md").read_text() if (d / "writeup.md").exists() else ""
         sector = re.match(r"S(\d+)_seed(\d+)", d.name)
-        runs.append(dict(id=d.name, meta=meta, rows=rows, sig=sig, report=rep, prog=prog, start=min(times), n_stars=n_stars, tics=tics,
+        runs.append(dict(id=d.name, meta=meta, rows=rows, sig=sig, report=rep, prog=prog, start=(parse_utc(meta["display_utc"]) or min(times)) if meta.get("display_utc") else min(times), n_stars=n_stars, tics=tics,
                          writeup=writeup, sector=sector, batchnotes=batchnotes.get(meta.get("source_name", d.name), []),
                          cover=next((a for a in arts if d.name in a.get("cover_for", [])), None),
                          art=[a for a in arts if d.name in a.get("runs", []) or any(t in tics for t in a.get("tics", []))]))

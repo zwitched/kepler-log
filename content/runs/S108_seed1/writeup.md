@@ -1,0 +1,9 @@
+This was a short search: 20 bright stars (TESS magnitude under 11) drawn from Sector 108, a patch of sky none of the earlier batches had touched. Stars that already host a known planet or candidate were skipped. All 20 were searched with no errors. Eleven showed at least one repeating signal and nine were quiet, giving 21 signals in total. Only one of those passed the automatic checks, and a closer look ruled it out too. This batch ends with no new candidate.
+
+That one passer was TIC 248987282. The search found a tiny dip of about 51 parts per million, repeating every 12.06 hours, nearly 200 times across four sectors. On paper it cleared the checks: the odd and even dips agree within the noise, and there's no dip halfway around the orbit. But the signal is weak, with an SNR of 8.1, just above the reporting threshold, and the folded light curve is mostly scatter with a shallow dip in the middle.
+
+The star itself settles it. TIC lists it as a giant, about 3.8 times the Sun's radius. An orbit that takes only 12 hours would sit roughly 2.7 to 3.6 solar radii from the centre, depending on the star's mass, which is inside the star. Whatever causes the dip, it can't be a planet circling there. The depth does repeat from sector to sector (32, 61, 71 and 51 ppm), so something real may be varying, perhaps low-level stellar pulsation, but it isn't a transit.
+
+The other 20 signals failed the automatic checks, mostly for looking like stellar variability (16), having odd and even dips of different depths (14), or implying an object too big to be a planet (13). Several came from bright giant stars. TIC 173035406, for example, is about 92 times the Sun's radius, and TIC 268863859 about 46.
+
+TIC 248987282 isn't a TOI or CTOI on ExoFOP, isn't in the NASA Exoplanet Archive, and isn't in the TESS or Gaia eclipsing-binary catalogues. It has no Gaia neighbours within 90 arcseconds, and its RUWE of 0.98 looks normal. Nothing has been submitted anywhere.
